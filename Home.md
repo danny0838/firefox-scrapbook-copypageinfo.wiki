@@ -10,7 +10,6 @@ ScrapBook X CopyPageInfo must work with ScrapBook installed. Make sure you have 
 
 If you had other ScrapBook X CopyPageInfo version installed, be sure to disable or remove all of them to prevent a potential conflict.
 
-Now, go to the downloads list below and download and install a desired version.
+Now, go to the [Firefox Addon](https://addons.mozilla.org/en-us/firefox/addon/scrapbook-copypageinfo/?src=dp-dl-othersby) page and install a desired version.
 
-## Downloads
-See [here](https://raw.githubusercontent.com/danny0838/firefox-scrapbook-copypageinfo/master/RELEASE.txt) for the full revision history.
+The full revision history is available [here](https://raw.githubusercontent.com/danny0838/firefox-scrapbook-copypageinfo/master/RELEASE.txt).
